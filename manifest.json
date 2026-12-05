@@ -8,6 +8,14 @@
     "category": "MoviesAndShows",
     "versions": [
       {
+        "version": "2026.12.05.80",
+        "changelog": "Automatische build van StartJellyfinStreamer (3ed232f12ed2).",
+        "targetAbi": "12.2.0.0",
+        "sourceUrl": "https://github.com/strammermax/jellyfin-plugins/releases/download/v2026.12.05.80/startjellyfinstreamer_2026.12.05.80.zip",
+        "checksum": "d4acff2ed3244d543e00f46967d744f5",
+        "timestamp": "2026-12-05T20:39:49Z"
+      },
+      {
         "version": "2026.12.05.75",
         "changelog": "Automatische build van StartJellyfinStreamer (bb93176bff42).",
         "targetAbi": "12.2.0.0",
