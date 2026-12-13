@@ -74,6 +74,14 @@
     "category": "MoviesAndShows",
     "versions": [
       {
+        "version": "2026.12.13.2",
+        "changelog": "Zoeken, toevoegen als .strm, gecomprimeerde releases en webplayer",
+        "targetAbi": "12.2.0.0",
+        "sourceUrl": "https://github.com/strammermax/jellyfin-plugins/releases/download/jellyfinnzbreciever-v2026.12.13.2/jellyfinnzbreciever_2026.12.13.2.zip",
+        "checksum": "5d2956545fb13b92db56ded99467be6d",
+        "timestamp": "2026-12-13T15:06:25Z"
+      },
+      {
         "version": "0.1.0.0",
         "changelog": "Eerste skelet: laadbare plugin, nog zonder functies",
         "targetAbi": "12.2.0.0",
