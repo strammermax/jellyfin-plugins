@@ -67,12 +67,20 @@
   },
   {
     "guid": "ea738ef7-dda3-485e-9b32-3ca31281475c",
-    "name": "JellyfinNZBReciever",
-    "description": "NZBstreamer als bron in Jellyfin.",
-    "overview": "NZBstreamer in Jellyfin",
+    "name": "JellyfinReelReciever",
+    "description": "ReelStreamer als bron in Jellyfin.",
+    "overview": "ReelStreamer in Jellyfin",
     "owner": "strammermax",
     "category": "MoviesAndShows",
     "versions": [
+      {
+        "version": "2026.12.14.3",
+        "changelog": "Hernoemd naar ReelReciever. Aanmelden met een API-sleutel, ReelStreamer zoeken in het netwerk, eenvoudigere instellingen. Vereist ReelStreamer 2026.12.14.4 of nieuwer.",
+        "targetAbi": "12.2.0.0",
+        "sourceUrl": "https://github.com/strammermax/jellyfin-plugins/releases/download/jellyfinreelreciever-v2026.12.14.3/jellyfinreelreciever_2026.12.14.3.zip",
+        "checksum": "4cae4d559fa5dde25151286a95c72919",
+        "timestamp": "2026-12-14T18:42:14Z"
+      },
       {
         "version": "2026.12.13.8",
         "changelog": "Series, alle films in de bibliotheek, nfo, poster en ondertitels, uitleg bij de instellingen, RAR- en gecomprimeerde releases gerepareerd",
